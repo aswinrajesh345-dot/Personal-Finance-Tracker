@@ -1,0 +1,12 @@
+# Python environment and cache
+__pycache__/
+*.pyc
+venv/
+.env
+
+# Database file
+data/*.db
+
+# IDE settings
+.antigravity/
+.vscode/
